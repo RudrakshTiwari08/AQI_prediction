@@ -111,25 +111,6 @@ aqi-prediction-ml/
 
 ---
 
-## 📈 Results & Figures
-
-### Model Performance Comparison
-![Model Comparison](figures/fig1_model_comparison.png)
-
-### Feature Importance (Random Forest)
-![Feature Importance](figures/fig2_feature_importance.png)
-
-### Actual vs Predicted AQI
-![Actual vs Predicted](figures/fig3_actual_vs_predicted.png)
-
-### City-wise Average AQI (2015–2020)
-![City AQI](figures/fig4_city_aqi.png)
-
-### Monthly Seasonal AQI Pattern
-![Seasonal](figures/fig5_seasonal.png)
-
-### Correlation Heatmap
-![Correlation](figures/fig6_correlation.png)
 
 ---
 
